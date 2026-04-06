@@ -1,0 +1,66 @@
+[
+    {
+      "id": 1,
+      "title": "ChatGPT",
+      "description": "Advanced conversational AI for writing, coding, and learning.\nSupports multiple use cases with natural language understanding.",
+      "price": 20,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+      "status": "popular"
+    },
+    {
+      "id": 2,
+      "title": "Midjourney",
+      "description": "AI-powered image generation tool for creative visuals.\nProduces high-quality artwork from text prompts.",
+      "price": 10,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png",
+      "status": "favourite"
+    },
+    {
+      "id": 3,
+      "title": "DALL·E",
+      "description": "Create realistic images and art from text descriptions.\nUseful for designers, marketers, and creatives.",
+      "price": 15,
+      "image": "https://freebiehive.com/wp-content/uploads/2024/05/Dall-E-Logo-PNG-758x473.jpg",
+      "status": "mostwanted"
+    },
+    {
+      "id": 4,
+      "title": "Grammarly",
+      "description": "AI writing assistant for grammar and clarity improvement.\nHelps enhance tone, style, and readability.",
+      "price": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB0_Hyc71OCVVUgTtXPk78uVeEabsgkImbfA&s",
+      "status": "popular"
+    },
+    {
+      "id": 5,
+      "title": "Notion AI",
+      "description": "AI integrated workspace for notes and productivity.\nAutomates writing, summarization, and planning tasks.",
+      "price": 10,
+      "image": "https://www.logoai.com/uploads/output/2022/11/27/ec16df78efccbb5704eef5778e0bc4df.jpg?t=1671845482",
+      "status": "favourite"
+    },
+    {
+      "id": 6,
+      "title": "Runway ML",
+      "description": "AI tools for video editing and content creation.\nEnables creators to generate and edit videos with AI.",
+      "price": 15,
+      "image": "https://d15shllkswkct0.cloudfront.net/wp-content/blogs.dir/1/files/2023/03/runway.png",
+      "status": "mostwanted"
+    },
+    {
+      "id": 7,
+      "title": "Copy.ai",
+      "description": "AI copywriting tool for marketing and content creation.\nGenerates ads, blogs, and social media content.",
+      "price": 0,
+      "image": "https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/629a702fc90e970b2626cd52_fb-og.jpg",
+      "status": "popular"
+    },
+    {
+      "id": 8,
+      "title": "Jasper AI",
+      "description": "AI content generator for businesses and marketers.\nCreates high-quality long-form and short-form content.",
+      "price": 39,
+      "image": "https://img.icons8.com/3d-fluency/1200/jasper-ai.jpg",
+      "status": "favourite"
+    }
+  ]
